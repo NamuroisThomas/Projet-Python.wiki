@@ -17,7 +17,8 @@ La création de celle-ci permettra à tous d’avoir accès aux mêmes questions
 
 ## 5.	Cible/Utilisateurs
 Les membres du kot étudiant The World voulant tester leurs connaissances.
-6.	Demande Fonctionnelles
+
+## 6.	Demande Fonctionnelles
 a.	L’utilisateur doit avoir accès à une liste de questions axées sur la culture générale apparaissant une part une.
 b.	L’utilisateur pourra répondre par des questions fermées. Il aura donc le choix entre une ou plusieurs réponses et ne pourra en choisir qu’une.
 c.	L’utilisateur aura à sa disposition un affichage de son score afin de pouvoir prendre connaissance de ses résultats.
