@@ -19,13 +19,13 @@ La création de celle-ci permettra à tous d’avoir accès aux mêmes questions
 Les membres du kot étudiant The World voulant tester leurs connaissances.
 
 ## 6.	Demande Fonctionnelles
-a.	L’utilisateur doit avoir accès à une liste de questions axées sur la culture générale apparaissant une part une.
-b.	L’utilisateur pourra répondre par des questions fermées. Il aura donc le choix entre une ou plusieurs réponses et ne pourra en choisir qu’une.
-c.	L’utilisateur aura à sa disposition un affichage de son score afin de pouvoir prendre connaissance de ses résultats.
-d.	L’application devra aussi modifier le score en cas de bonne réponse. Un système de pénalité en cas de mauvaise réponse devra aussi être intégré.
-e.	L’application n’est pas multijoueur. Elle devra donc permettre la liaison d’un score à un pseudo afin que plusieurs personnes puissent jouer sur le même appareil en local.
-f.	Avant de commencer un quiz, il devra être possible de sélectionner un thème de question. Si un joueur demande à avoir un quiz sur l’espace il faut que le quiz ne présente que des questions en rapport avec ce thème.
-g.	L’utilisateur pourra ajouter de nouvelles questions et les réponses via l’application afin qu’ils ne doivent pas accéder aux fichiers sources.
+* a.	L’utilisateur doit avoir accès à une liste de questions axées sur la culture générale apparaissant une part une.
+* b.	L’utilisateur pourra répondre par des questions fermées. Il aura donc le choix entre une ou plusieurs réponses et ne pourra en choisir qu’une.
+* c.	L’utilisateur aura à sa disposition un affichage de son score afin de pouvoir prendre connaissance de ses résultats.
+* d.	L’application devra aussi modifier le score en cas de bonne réponse. Un système de pénalité en cas de mauvaise réponse devra aussi être intégré.
+* e.	L’application n’est pas multijoueur. Elle devra donc permettre la liaison d’un score à un pseudo afin que plusieurs personnes puissent jouer sur le même appareil en local.
+* f.	Avant de commencer un quiz, il devra être possible de sélectionner un thème de question. Si un joueur demande à avoir un quiz sur l’espace il faut que le quiz ne présente que des questions en rapport avec ce thème.
+* g.	L’utilisateur pourra ajouter de nouvelles questions et les réponses via l’application afin qu’ils ne doivent pas accéder aux fichiers sources.
 
 ## 7.	Contraintes
 L’application devra être codée en python à la demande du coach du groupe prestataire.
