@@ -9,6 +9,8 @@ Il pourra être joué par un utilisateur à la fois et qui sera créé avant le 
 Lors du lancement, le joueur devra choisir le thème sur lequel va se baser la partie. Ce thème contiendra une liste de questions où nous pourrons trouver les questions qui vont être posées à l'utilisateur ainsi que les réponses possibles à celles-ci.
 
 
+
+
 ## Infrastructure
 
 ![](https://github.com/NamuroisThomas/Projet-Python/blob/main/shema.png)
