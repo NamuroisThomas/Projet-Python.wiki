@@ -1,4 +1,4 @@
-La majorité du projet a été fait en pair programming. Il est donc difficile de réellement identifier qui à réalisé quoi. Nous pouvons cependant faire une distinction sur la quantité de travail sur une fonctionnalité apporté par l'un par rapport à l'autre.
+La majorité du projet a été fait en pair programming. Il est donc difficile de réellement identifier qui a réalisé quoi. Nous pouvons cependant faire une distinction sur la quantité de travail sur une fonctionnalité apportée par l'un par rapport à l'autre.
 
 Principalement réalisé par Thomas:
 * Classe Partie:
